@@ -1,0 +1,49 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(218, 205, 177);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 40px;
+    margin: 0;
+}
+
+.zone {
+    width: 200px;
+    height: 300px;
+    border: 2px dashed #9c9c9c;
+    border-radius: 12px;
+    background-color: white;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.zone.dragover {
+    background-color: rgb(242, 122, 176);
+    border-color: rgb(251, 79, 108)
+}
+
+.item {
+    width: 150px;
+    margin: 10px;
+    padding: 10px;
+    background-color: bisque;
+    text-align: center;
+    border-radius: 8px;
+    cursor: grab;
+    user-select: none;
+}
+
+.item:active {
+    cursor: grabbing;
+}
+
+.hint {
+    color: rgb(74, 74, 237);
+    margin-top: 100px;
+}
